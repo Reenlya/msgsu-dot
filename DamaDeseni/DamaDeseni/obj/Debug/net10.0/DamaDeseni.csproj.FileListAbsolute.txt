@@ -1,0 +1,15 @@
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\bin\Debug\net10.0\DamaDeseni.exe
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\bin\Debug\net10.0\DamaDeseni.deps.json
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\bin\Debug\net10.0\DamaDeseni.runtimeconfig.json
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\bin\Debug\net10.0\DamaDeseni.dll
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\bin\Debug\net10.0\DamaDeseni.pdb
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.GeneratedMSBuildEditorConfig.editorconfig
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.AssemblyInfoInputs.cache
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.AssemblyInfo.cs
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.csproj.CoreCompileInputs.cache
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.dll
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\refint\DamaDeseni.dll
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.pdb
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.genruntimeconfig.cache
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\ref\DamaDeseni.dll
+F:\MSGSUprogramlamaDersi\DamaDeseni\DamaDeseni\obj\Debug\net10.0\DamaDeseni.csproj.Up2Date
