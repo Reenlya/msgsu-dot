@@ -1,4 +1,5 @@
-﻿int satirSayisi;
+﻿//Hocam ne yaptığımızı hatırlamıyorum dosyayıda bulamadım sanırım böyle bir şeydi hatırladığım kadarıyla yaptım
+int satirSayisi;
 
 Console.Write("Satır sayısını girin: ");
 
